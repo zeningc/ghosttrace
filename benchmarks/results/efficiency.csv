@@ -1,0 +1,9 @@
+method,parameters,training s,median ms,p95 ms,median ms > 25 spans
+mlp,39217,7.4,1.48,5.23,6.45
+bilstm,95377,17.3,2.04,7.86,10.12
+gat,77481,18.3,2.31,6.65,8.37
+ghosttrace,68220,13.2,2.22,7.25,9.28
+gat-ghost,89138,48.0,3.72,9.8,11.79
+dcsem-trace,41041,12.5,2.91,8.1,9.81
+eigf-trace,62049,275.3,4.46,9.48,10.74
+stemp-trace,461849,78.4,5.1,12.4,14.39

@@ -1,0 +1,356 @@
+{
+  "resourceSpans": [
+    {
+      "scopeSpans": [
+        {
+          "spans": [
+            {
+              "traceId": "5b8efff798038103d269b633813fc60c",
+              "spanId": "0000000000000001",
+              "name": "invoke_agent Orchestrator",
+              "startTimeUnixNano": "1760000000000000000",
+              "endTimeUnixNano": "1760000001000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"Plan: step 1, find the opening year of the Harbor Museum. Step 2, find the year of the annex. Step 3, compute the difference and report it.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Orchestrator"
+                  }
+                },
+                {
+                  "key": "ghosttrace.lane",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ghosttrace.hop",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ghosttrace.parents",
+                  "value": {
+                    "arrayValue": {
+                      "values": []
+                    }
+                  }
+                },
+                {
+                  "key": "ghosttrace.delegates_to",
+                  "value": {
+                    "stringValue": "WebSearcher"
+                  }
+                },
+                {
+                  "key": "ghosttrace.task",
+                  "value": {
+                    "stringValue": "In which year did the Harbor Museum of Lindqvist open to the public, and how many years passed until its annex was added?"
+                  }
+                },
+                {
+                  "key": "ghosttrace.roster",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "ArchiveReader"
+                        },
+                        {
+                          "stringValue": "Coder"
+                        },
+                        {
+                          "stringValue": "Executor"
+                        },
+                        {
+                          "stringValue": "Orchestrator"
+                        },
+                        {
+                          "stringValue": "WebSearcher"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5b8efff798038103d269b633813fc60c",
+              "spanId": "0000000000000003",
+              "name": "invoke_agent Orchestrator",
+              "startTimeUnixNano": "1760000002000000000",
+              "endTimeUnixNano": "1760000003000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"The museum opened in 1931. Next step: find out when the annex was added.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Orchestrator"
+                  }
+                },
+                {
+                  "key": "ghosttrace.lane",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ghosttrace.hop",
+                  "value": {
+                    "intValue": "2"
+                  }
+                },
+                {
+                  "key": "ghosttrace.parents",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "0000000000000002@0:1"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "ghosttrace.delegates_to",
+                  "value": {
+                    "stringValue": "ArchiveReader"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5b8efff798038103d269b633813fc60c",
+              "spanId": "0000000000000004",
+              "name": "invoke_agent ArchiveReader",
+              "startTimeUnixNano": "1760000004000000000",
+              "endTimeUnixNano": "1760000005000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"The city archive lists the inauguration of the annex on 12 May 1974. Source: https://archive.example.org/lindqvist/annex\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "ArchiveReader"
+                  }
+                },
+                {
+                  "key": "ghosttrace.lane",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ghosttrace.hop",
+                  "value": {
+                    "intValue": "3"
+                  }
+                },
+                {
+                  "key": "ghosttrace.parents",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "0000000000000003@0:2"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5b8efff798038103d269b633813fc60c",
+              "spanId": "0000000000000005",
+              "name": "invoke_agent Coder",
+              "startTimeUnixNano": "1760000006000000000",
+              "endTimeUnixNano": "1760000007000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"```python\\nprint(1974 - 1931)\\n```\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Coder"
+                  }
+                },
+                {
+                  "key": "ghosttrace.lane",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ghosttrace.hop",
+                  "value": {
+                    "intValue": "4"
+                  }
+                },
+                {
+                  "key": "ghosttrace.parents",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "0000000000000004@0:3"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5b8efff798038103d269b633813fc60c",
+              "spanId": "0000000000000006",
+              "name": "execute_tool Executor",
+              "startTimeUnixNano": "1760000008000000000",
+              "endTimeUnixNano": "1760000009000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"exitcode: 0 (execution succeeded)\\nCode output: 43\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Executor"
+                  }
+                },
+                {
+                  "key": "ghosttrace.lane",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ghosttrace.hop",
+                  "value": {
+                    "intValue": "5"
+                  }
+                },
+                {
+                  "key": "ghosttrace.parents",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "0000000000000005@0:4"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5b8efff798038103d269b633813fc60c",
+              "spanId": "0000000000000007",
+              "name": "invoke_agent Orchestrator",
+              "startTimeUnixNano": "1760000010000000000",
+              "endTimeUnixNano": "1760000011000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"FINAL ANSWER: The museum opened in 1931 and the annex followed 43 years later.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Orchestrator"
+                  }
+                },
+                {
+                  "key": "ghosttrace.lane",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ghosttrace.hop",
+                  "value": {
+                    "intValue": "6"
+                  }
+                },
+                {
+                  "key": "ghosttrace.parents",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "0000000000000006@0:5"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
